@@ -14,6 +14,7 @@ public class CalculadoraApp {
             System.out.println("4. División");
             System.out.println("0. Salir");
             System.out.print("Elige una opción: ");
+            System.out.println("prueba");
             opcion = sc.nextInt();
 
             if (opcion == 0) break;
@@ -31,6 +32,7 @@ public class CalculadoraApp {
                 case 3 -> operacion = new Multiplicacion(num1, num2);
                 case 4 -> operacion = new Division(num1, num2);
                 default -> System.out.println("Opción no válida.");
+
             }
 
             if (operacion != null) {
